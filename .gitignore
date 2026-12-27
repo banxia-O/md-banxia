@@ -6,3 +6,8 @@ Thumbs.db
 
 # 临时文件
 *.tmp
+
+# VitePress 与依赖
+node_modules/
+.vitepress/cache/
+.vitepress/dist/

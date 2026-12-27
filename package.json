@@ -1,0 +1,26 @@
+{
+  "name": "md-banxia",
+  "version": "2.0.0",
+  "description": "半夏笔记 — 放射肿瘤科临床思考与学习笔记",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/banxia-O/md-banxia.git"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.48"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
